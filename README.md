@@ -29,7 +29,7 @@ Where:
 - \(w\): Weight
 - \(b\): Bias
 - \(x\): Input
-- \(\hat{y}\): Prediction
+- $$\hat{y}$$: Prediction
 
 ### 2. Loss Function
 
@@ -63,7 +63,7 @@ $$
 b := b-\alpha\frac{\partial MSE}{\partial b}
 $$
 
-Where \(\alpha\) is the learning rate.
+Where $$\alpha$$ is the learning rate.
 
 ## Project Structure
 

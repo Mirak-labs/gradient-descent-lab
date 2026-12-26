@@ -21,9 +21,9 @@ The goal is to understand the mathematical foundations of Machine Learning by im
 
 The model predicts an output using:
 
-\[
+$$
 \hat{y} = wx + b
-\]
+$$
 
 Where:
 - \(w\): Weight
@@ -35,33 +35,33 @@ Where:
 
 The model's performance is measured using Mean Squared Error (MSE):
 
-\[
+$$
 MSE = \frac{1}{n}\sum_{i=1}^{n}(\hat{y}_i-y_i)^2
-\]
+$$
 
 ### 3. Gradient Descent
 
 The parameters are optimized by calculating the partial derivatives:
 
-\[
-\frac{\partial MSE}{\partial w} =
-\frac{2}{n}\sum_{i=1}^{n}(\hat{y}_i-y_i)x_i
-\]
+$$
+\frac{\partial MSE}{\partial w}
+= \frac{2}{n}\sum_{i=1}^{n}(\hat{y}_i-y_i)x_i
+$$
 
-\[
-\frac{\partial MSE}{\partial b} =
-\frac{2}{n}\sum_{i=1}^{n}(\hat{y}_i-y_i)
-\]
+$$
+\frac{\partial MSE}{\partial b}
+= \frac{2}{n}\sum_{i=1}^{n}(\hat{y}_i-y_i)
+$$
 
 Then updating the parameters:
 
-\[
+$$
 w := w-\alpha\frac{\partial MSE}{\partial w}
-\]
+$$
 
-\[
+$$
 b := b-\alpha\frac{\partial MSE}{\partial b}
-\]
+$$
 
 Where \(\alpha\) is the learning rate.
 
@@ -114,9 +114,9 @@ y = [2, 4, 6, 8, 10]
 
 The model successfully learned an approximation of the relationship:
 
-\[
+$$
 y = 2x
-\]
+$$
 
 ## Technologies
 
